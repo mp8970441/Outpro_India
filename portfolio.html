@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse case studies and portfolio project highlights by Outpro.India. Review B2B KPI improvements in BPO support, IT outstaffing, and marketing campaigns.">
+    <title>Portfolio & Case Studies | Outpro.India</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        if (sessionStorage.getItem('isLoggedIn') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+</head>
+<body>
+    <!-- Header / Navigation Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <main>
+        <!-- Portfolio Hero -->
+        <section class="section-padding" style="background: radial-gradient(circle at 90% 10%, rgba(59, 130, 246, 0.05) 0%, transparent 60%); text-align: center;">
+            <div class="container">
+                <span class="section-tag">Case Studies</span>
+                <h1 class="hero-title" style="margin-bottom: 1.5rem;">Proven Results. <br><span class="gradient-text">Zero Compromises.</span></h1>
+                <p class="section-desc" style="max-width: 600px;">Review our B2B project logs to see how Outpro.India implements operational systems, custom workflows, and cloud architectures to support global brands.</p>
+            </div>
+        </section>
+
+        <!-- Portfolio Gallery Section -->
+        <section class="section-padding" style="border-top: 1px solid var(--border-color); background: rgba(13, 18, 34, 0.15);">
+            <div class="container">
+                <!-- Filter Tabs -->
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All Case Studies</button>
+                    <button class="filter-btn" data-filter="bpo">BPO & Backoffice</button>
+                    <button class="filter-btn" data-filter="it">IT Staffing & DevOps</button>
+                    <button class="filter-btn" data-filter="digital">Digital Campaigns</button>
+                </div>
+
+                <!-- Cards Grid -->
+                <div class="portfolio-grid">
+                    <!-- Project 1 (BPO) -->
+                    <div class="portfolio-card" data-category="bpo" data-desc="Outpro.India migrated customer operations for a leading global fintech firm into a dedicated BPO cell. By implementing hybrid automated response flows and 24/7 coverage, we minimized response times and bolstered customer loyalty metrics.">
+                        <img src="assets/images/bpo_dashboard.png" alt="Fintech Support Center" class="portfolio-thumb" loading="lazy">
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">BPO Operations</span>
+                            <h3 class="portfolio-name">Fintech Support Center Scale</h3>
+                            <div class="portfolio-kpi">42% Cost Reduction</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 (IT) -->
+                    <div class="portfolio-card" data-category="it" data-desc="We supplied a Tier-1 tech supplier with a dedicated offshore developer cell specializing in AWS cloud infrastructure and React development. This allowed rapid product delivery within strict security standards.">
+                        <img src="assets/images/cloud_infra.png" alt="Cloud Operations Squad" class="portfolio-thumb" loading="lazy">
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">IT Staffing</span>
+                            <h3 class="portfolio-name">Cloud Operations Squad</h3>
+                            <div class="portfolio-kpi">99.98% System Uptime</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 (Digital) -->
+                    <div class="portfolio-card" data-category="digital" data-desc="Outpro.India created a fully integrated digital acquisition strategy for an e-commerce leader, utilizing optimized content hubs and data analytics, driving high organic traffic conversions.">
+                        <img src="assets/images/E-commerce.png" alt="E-Commerce Brand Campaign" class="portfolio-thumb" loading="lazy">
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">Digital Marketing</span>
+                            <h3 class="portfolio-name">E-Commerce Brand Campaign</h3>
+                            <div class="portfolio-kpi">180% Organic Traffic Rise</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 (BPO) -->
+                    <div class="portfolio-card" data-category="bpo" data-desc="A national supply chain and logistics company needed L1 dispatch scheduling. Outpro.India set up a 10-person tracking desk that operates 24/7/365 to verify invoice documents, route schedules, and handle carrier check-ins.">
+                        <img src="assets/images/warehouse.png" alt="Logistics Dispatch Desk" class="portfolio-thumb" loading="lazy">
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">BPO Operations</span>
+                            <h3 class="portfolio-name">Logistics Dispatch Control Desk</h3>
+                            <div class="portfolio-kpi">95% On-Time Dispatch SLA</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 (IT) -->
+                    <div class="portfolio-card" data-category="it" data-desc="Augmented a growth-stage SaaS company's internal dev team with 4 pre-vetted senior QA Automation professionals who integrated Selenium and Cypress end-to-end regression suites into their CI/CD pipelines.">
+                        <img src="assets/images/software testing.png" alt="SaaS Platform Testing & QA" class="portfolio-thumb" loading="lazy">
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">IT Staffing</span>
+                            <h3 class="portfolio-name">SaaS Platform Testing & QA</h3>
+                            <div class="portfolio-kpi">65% Defect Leakage Drop</div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 (Digital) -->
+                    <div class="portfolio-card" data-category="digital" data-desc="For a network of primary care clinics, we optimized local search directories, deployed highly researched medical review boards content hubs, and corrected schema markups, driving patient acquisition channels.">
+                        <img src="assets/images/healthcare AI analytics.png" alt="Healthcare Network SEO" class="portfolio-thumb" loading="lazy">
+                        <div class="portfolio-body">
+                            <span class="portfolio-category">Digital Marketing</span>
+                            <h3 class="portfolio-name">Healthcare Network SEO Reach</h3>
+                            <div class="portfolio-kpi">300% Organic Leads Growth</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="container section-padding">
+            <div class="cta-sec text-center">
+                <h2 class="section-title">Want to Know How We Can Assist You?</h2>
+                <p class="text-muted" style="max-width: 600px; margin: 0 auto 2.5rem;">Review client references, access detailed whitepapers, or schedule a custom proof-of-concept sprint matching your operations plan.</p>
+                <a href="contact.html" class="btn btn-primary">Schedule Case Consultation</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Case Study Lightbox / Modal -->
+    <div class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <span class="modal-tag" style="font-size: 0.8rem; color: var(--accent); font-weight: 700; text-transform: uppercase;">Category</span>
+            <h3 class="modal-title" style="font-size: 2rem; margin: 0.5rem 0 1.5rem;">Case Study Title</h3>
+            <div class="grid-2" style="gap: 2rem; align-items: start;">
+                <div>
+                    <img src="" alt="Case Study Detail Image" class="modal-image" style="width:100%; border-radius:12px; border:1px solid var(--border-color);" loading="lazy">
+                </div>
+                <div>
+                    <div class="modal-kpi-highlight" style="background: rgba(6,182,212,0.1); border: 1px solid rgba(6,182,212,0.2); padding: 12px 16px; border-radius:8px; font-weight: 700; color: #a5f3fc; display: inline-block; margin-bottom: 1.5rem;">
+                        Metric KPI Value
+                    </div>
+                    <p class="modal-body-text text-muted" style="font-size: 0.95rem; line-height: 1.6;">
+                        Detailed case study story description goes here.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: 2rem; width: 100%;">Discuss Similar Project</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js"></script>
+</body>
+</html>

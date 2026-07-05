@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Outpro.India. Secure B2B consultation, quote estimates, and developer sourcing details.">
+    <title>Contact Us | Outpro.India</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        if (sessionStorage.getItem('isLoggedIn') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+</head>
+<body>
+    <!-- Header / Navigation Placeholder -->
+    <div id="header-placeholder"></div>
+
+        <!-- Contact Intro Hero -->
+        <section class="section-padding" style="background: radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.05) 0%, transparent 60%); text-align: center;">
+            <div class="container">
+                <span class="section-tag">Partner Consultation</span>
+                <h1 class="hero-title" style="margin-bottom: 1.5rem;">Let's Align Your <br><span class="gradient-text">Offshore Squad</span></h1>
+                <p class="section-desc" style="max-width: 600px;">Connect with an Outpro.India onboarding specialist to scope transaction workloads, schedule developer pre-vetting, or download SLA agreements.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section Split Layout -->
+        <section class="section-padding" style="border-top: 1px solid var(--border-color); background: rgba(13, 18, 34, 0.15);">
+            <div class="container grid-2">
+                <!-- Info cards & Map Column -->
+                <div style="display: flex; flex-direction: column; gap: 2rem;">
+                    <div>
+                        <h2 style="font-size: 1.8rem; margin-bottom: 1.5rem;">Corporate Touchpoints</h2>
+                        
+                        <!-- Card 1 -->
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon flex-center">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-info-text">
+                                <h4>Headquarters Operations</h4>
+                                <p>Level 4, Cyber Towers, Tech District Phase 1, Bangalore, Karnataka 560001, India</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon flex-center">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-info-text">
+                                <h4>Enterprise Inquiries</h4>
+                                <p>ops@outpro.india | response time &lt; 4 hours</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="contact-info-card">
+                            <div class="contact-info-icon flex-center">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-info-text">
+                                <h4>Support Operations</h4>
+                                <p>+91 (80) 4920-4100 | 24/7 client hotline</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Styled Map Visualisation Placeholder -->
+                    <div>
+                        <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Facility Location</h3>
+                        <div class="map-placeholder flex-center" style="flex-direction: column; gap: 10px; background: linear-gradient(135deg, #0f1424 0%, #080b15 100%);">
+                            <i data-lucide="globe" style="width: 45px; height: 45px; color: var(--accent); animation: pulse 2s infinite;"></i>
+                            <div class="text-center">
+                                <h4 style="font-size: 1rem;">Bangalore Technology Center</h4>
+                                <p class="text-muted" style="font-size: 0.85rem; margin-top: 2px;">12.9716° N, 77.5946° E</p>
+                            </div>
+                            <span style="border:1px solid rgba(6,182,212,0.3); background: rgba(6,182,212,0.1); padding: 4px 10px; border-radius:50px; font-size:0.75rem; color:#a5f3fc;">ISO 27001 Access Secured</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div>
+                    <div class="form-wrapper">
+                        <span class="section-tag" style="margin-bottom:0.5rem;">Lead Scope</span>
+                        <h2 class="form-title" style="margin-bottom: 1.5rem;">Request Consultation</h2>
+                        
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" required placeholder="Marcus Vance">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Business Email Address</label>
+                                <input type="email" id="email" required placeholder="marcus.vance@finnova.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="company">Company / Organization</label>
+                                <input type="text" id="company" placeholder="Finnova Group Ltd">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service">Target Capability Line</label>
+                                <select id="service" required>
+                                    <option value="" disabled selected>Select service line...</option>
+                                    <option value="BPO Support Desks">BPO & Support Operations</option>
+                                    <option value="IT Developer Augmentation">IT Outstaffing & Cloud Ops</option>
+                                    <option value="Digital Acquisition Funnels">Digital Marketing & SEO</option>
+                                    <option value="Custom SLA Scoping">SLA Consulting & Audits</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Scope of Work Details</label>
+                                <textarea id="message" rows="4" required placeholder="Provide details on target scaling schedules, volume constraints, or technology profiles needed..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Submit Operational Request</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Access the Outpro.India Client Portal. Live metrics, SLA statistics dashboards, and developer pod boards.">
+    <title>Client Portal Login | Outpro.India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between;">
+    <!-- Header / Navigation -->
+    <header style="position: static; height: 80px; background: transparent; border-bottom: 1px solid var(--border-color);">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <div class="logo-dot"></div>
+                <span class="logo-text">Outpro.India</span>
+            </a>
+            <nav>
+                <a href="index.html" style="font-weight: 600;"><i data-lucide="arrow-left" style="width:16px; height:16px; vertical-align:middle; margin-right:6px;"></i> Back to Home</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container flex-center" style="flex-grow: 1; padding: 4rem 0;">
+        <div class="form-wrapper" style="width: 100%; max-width: 450px;">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <div class="logo-dot" style="margin: 0 auto 10px; width: 14px; height: 14px; box-shadow: 0 0 12px var(--accent);"></div>
+                <h2 class="form-title">Client Portal</h2>
+                <p class="text-muted" style="font-size: 0.9rem; margin-top: 4px;">Monitor your active offshore squads and review SLA stats</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Corporate Email Address</label>
+                    <input type="email" id="loginEmail" required placeholder="name@company.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="loginPassword">Portal Password</label>
+                    <input type="password" id="loginPassword" required placeholder="••••••••">
+                </div>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 1.5rem; font-size:0.85rem;">
+                    <label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
+                        <input type="checkbox" style="width:auto; margin:0;" checked> Remember workspace
+                    </label>
+                    <a href="#" style="color:var(--accent);" onclick="showToast('Password recovery workflow triggered. An authentication code has been simulated for your email.')">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Authenticate Session</button>
+            </form>
+
+            <div style="text-align: center; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem; font-size: 0.9rem;">
+                <p class="text-muted">Don't have client credentials yet? <br><a href="signup.html" style="color:var(--accent); font-weight:600;">Request Portal Workspace</a></p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: transparent; border-top: 1px solid var(--border-color); padding: 1.5rem 0; margin-top: 0;">
+        <div class="container footer-bottom" style="border: none; padding: 0;">
+            <p>&copy; 2026 Outpro.India. Secure Enterprise Portal.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Security Audit</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            sessionStorage.setItem('isLoggedIn', 'true');
+            showToast('Authorization successful! Logging you in...');
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
